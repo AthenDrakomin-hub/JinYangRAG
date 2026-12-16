@@ -1,3 +1,5 @@
+> **⚠️ 本仓库已归档（2026-12-17）**：全部源码已迁入主线仓 [Fully-Automated-Community-System](https://github.com/AthenDrakomin-hub/Fully-Automated-Community-System) 的 `legacy/JinYangRAG/` 目录，决策见 [ADR-0001](https://github.com/AthenDrakomin-hub/Fully-Automated-Community-System/blob/main/docs/adr/0001-merge-speech-community-projects.md)。本仓只读保留，不再接受新需求与提交。
+
 # Jin Yang RAG v2.0 · 群活跃话术智能体
 
 > 销冠思维引擎（v1.0.1）原样保留。v2.0 在侧栏新增"话术生成" tab，自动从 Supabase 业务文档识别 → 多 agent 协作生成多角色群聊话术。主人手动复制到群。
